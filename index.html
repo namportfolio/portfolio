@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nam Bui | Designer and Content Creator, Auckland</title>
+<meta name="description" content="Auckland designer and content creator. Menu design, food photography, social content, video editing, and print and digital assets for hospitality and retail brands.">
+<meta property="og:title" content="Nam Bui | Designer and Content Creator, Auckland">
+<meta property="og:description" content="Auckland designer and content creator. Menu design, food photography, social content, video editing, and print and digital assets for hospitality and retail brands.">
+<meta name="theme-color" content="#d2d3c3">
+<link rel="icon" href="images/logo.png">
+<link rel="preload" href="fonts/Alegros-PersonalUse.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="fonts/Queensides-Medium.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+<header class="bar">
+  <a class="logo" href="#top" aria-label="Nam Design, home">
+    <img src="images/logo.png" alt="" width="33" height="33">
+    <span class="roles"><span>Designer &amp;</span><span>Content</span><span>Creator</span></span>
+  </a>
+  <div class="menu">
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false"><i></i></button>
+    <nav class="links" aria-label="Main">
+      <a href="#portfolio">Portfolio</a>
+      <a href="#services">Services</a>
+    </nav>
+    <a class="button" href="#contact">Contact</a>
+  </div>
+</header>
+
+<main class="home">
+
+  <!-- Top: the green ball with falling sand, and your name -->
+  <div class="lines" aria-hidden="true"><i></i><i></i></div>
+  <section class="hero">
+    <div class="ball" aria-hidden="true"><canvas></canvas></div>
+    <h1 class="name"><span>Nam</span> <span>Design</span></h1>
+  </section>
+
+  <!-- About -->
+  <section class="about">
+    <div class="shapes">
+      <div class="a1"><h2 class="title">Designer and content creator</h2></div>
+      <div class="a2"><h2 class="title">Kia Ora, It's Nam.</h2></div>
+      <div class="a3"><p>I'm a designer and content creator in Auckland, with about three years of design and content work. I photograph food and products, edit short videos for social, and design menus, campaigns, print and digital assets. I've worked with hospitality and retail brands, including Ajisen Ramen, Mai House Hotel and Shosha's 100-store network, and I'm currently Front of House at Ragtag, a Michelin Guide restaurant in Auckland.</p></div>
+    </div>
+    <div class="dot"></div>
+  </section>
+
+  <!-- Portfolio: copy one <li> block to add a project -->
+  <section class="portfolio" id="portfolio">
+    <h2 class="title">Portfolio</h2>
+    <ul>
+      <li>
+        <a href="projects/ajisen.html"><h3 class="title">Ajisen</h3><p>Food Photography, Menu Design</p></a>
+        <img src="images/ajisen-thumb.webp" alt="" width="480" height="480" loading="lazy">
+      </li>
+      <li>
+        <a href="projects/mai-house.html"><h3 class="title">Mai House</h3><p>Video Editing</p></a>
+        <img src="images/maihouse-thumb.webp" alt="" width="288" height="360" loading="lazy">
+      </li>
+      <li>
+        <a href="projects/shosha.html"><h3 class="title">Shosha</h3><p>Marketing Design, Social Content, Print</p></a>
+        <img src="images/shosha-thumb.webp" alt="" width="480" height="480" loading="lazy">
+      </li>
+    </ul>
+  </section>
+
+  <!-- Services -->
+  <section class="services" id="services">
+    <div class="shapes">
+      <div class="s1">
+        <h2 class="title">What I do</h2>
+        <p>I plan and shoot photography and video, edit short-form content for social, and design campaign artwork, packaging, menus and print. I've worked with restaurants, hotels, retail chains and outdoor brands, and I enjoy working closely with the people behind the product to find the story worth telling.</p>
+      </div>
+      <div class="s2">
+        <ul>
+      <li><img src="images/ico-campaign.svg" alt="" loading="lazy"><span>Campaign Artwork</span></li>
+      <li><img src="images/ico-menu.svg" alt="" loading="lazy"><span>Menu, Packaging &amp; Print</span></li>
+      <li><img src="images/ico-photo.svg" alt="" loading="lazy"><span>Photography</span></li>
+      <li><img src="images/ico-social.svg" alt="" loading="lazy"><span>Social Content</span></li>
+      <li><img src="images/ico-video.svg" alt="" loading="lazy"><span>Video Editing</span></li>
+        </ul>
+      </div>
+      <div class="ring" aria-hidden="true"><div class="star"></div></div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <a class="email" href="mailto:stevennam1406@gmail.com">stevennam1406@gmail.com</a>
+    <form>
+      <input name="name" type="text" placeholder="Your name" aria-label="Your name" autocomplete="name" maxlength="256">
+      <input name="email" type="email" placeholder="Your email" aria-label="Your email" autocomplete="email" maxlength="256" required>
+      <input name="message" type="text" placeholder="How can I be of assistance?" aria-label="Your message" maxlength="2000" required>
+      <input class="trap" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit">Submit</button>
+      <p class="note" role="status"></p>
+    </form>
+  </section>
+
+</main>
+<a class="top" href="#top"><img src="images/arrow-up.svg" alt="">Back to Top</a>
+
+<script src="js/ball-skin.js"></script>
+<script src="js/ball.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
