@@ -17,5 +17,7 @@ A plain website: HTML, CSS and a little JavaScript. Nothing to install or build.
 | Ball size, spin speed, amount of sand | the settings at the top of `js/ball.js` |
 | Where the contact form sends messages | `FORM_LINK` at the top of `js/site.js` |
 
+After changing `style.css` or a file in `js/`, raise the number in `?v=2` where the pages load it. That makes phones fetch the new version straight away instead of using a stored copy.
+
 ## Fonts
 Alegros (Letterara) is marked "Personal use only", and Queensides (Fikryal Studio) is "All rights reserved". Both need the maker's permission or a licence for commercial use. Libre Franklin is free under the SIL Open Font License.
